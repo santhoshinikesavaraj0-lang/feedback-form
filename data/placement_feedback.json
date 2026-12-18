@@ -1,0 +1,210 @@
+{
+  "students": [
+    {
+      "id": "stu_001",
+      "name": "Rohan Verma",
+      "email": "rohan.verma@college.edu",
+      "passwordHash": "370de2a03ed1a519e16d5de84ccb726b:de448af866df71734d098ce15b9e671569e16515e8b21bfe1fdaae134654e76dc352ecb974123ee19f8877062e1bbc00ca6d9a49752fcbb55054fcfd2a8a16dd",
+      "department": "Computer Science & Engineering",
+      "yearOfStudy": "Final Year",
+      "createdAt": "2026-11-10T09:00:00.000Z"
+    },
+    {
+      "id": "stu_002",
+      "name": "Priya Nair",
+      "email": "priya.nair@college.edu",
+      "passwordHash": "370de2a03ed1a519e16d5de84ccb726b:de448af866df71734d098ce15b9e671569e16515e8b21bfe1fdaae134654e76dc352ecb974123ee19f8877062e1bbc00ca6d9a49752fcbb55054fcfd2a8a16dd",
+      "department": "Information Technology",
+      "yearOfStudy": "Third Year",
+      "createdAt": "2026-11-10T09:05:00.000Z"
+    },
+    {
+      "id": "stu_003",
+      "name": "Arjun Mehta",
+      "email": "arjun.mehta@college.edu",
+      "passwordHash": "370de2a03ed1a519e16d5de84ccb726b:de448af866df71734d098ce15b9e671569e16515e8b21bfe1fdaae134654e76dc352ecb974123ee19f8877062e1bbc00ca6d9a49752fcbb55054fcfd2a8a16dd",
+      "department": "Computer Science & Engineering",
+      "yearOfStudy": "Final Year",
+      "createdAt": "2026-11-10T09:10:00.000Z"
+    }
+  ],
+  "admins": [
+    {
+      "id": "adm_001",
+      "name": "Dr. Kavita Iyer",
+      "email": "admin@college.edu",
+      "passwordHash": "a6c8afcdf2623e41018356b81262fbc8:26ee2006d73554bd702b35ff77860d17f53063d3b386c414dadc66bd48abd6419416023073b15b9efc79e98da71dddd9eace35cbe52ffe4523b7e136eacd6557",
+      "role": "Placement Officer"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "fb_101",
+      "studentName": "Arjun Mehta",
+      "yearOfStudy": "Final Year",
+      "department": "Computer Science & Engineering",
+      "email": "arjun.mehta@college.edu",
+      "answers": {
+        "q1_useful": "Very Good",
+        "q2_trainer": "Very Good",
+        "q3_aptitude": "Good",
+        "q4_communication": "Good",
+        "q5_technical": "Very Good",
+        "q6_mock_interviews": "Very Good",
+        "q7_doubts": "Very Good",
+        "q8_schedule": "Good",
+        "q9_overall": "Very Good"
+      },
+      "suggestions": "System design and live coding mock rounds were especially valuable before campus drives.",
+      "submittedAt": "2026-12-10T10:15:00.000Z",
+      "averageScore": 3.67
+    },
+    {
+      "id": "fb_102",
+      "studentName": "Sneha Kulkarni",
+      "yearOfStudy": "Final Year",
+      "department": "Information Technology",
+      "email": "sneha.kulkarni@college.edu",
+      "answers": {
+        "q1_useful": "Very Good",
+        "q2_trainer": "Good",
+        "q3_aptitude": "Very Good",
+        "q4_communication": "Very Good",
+        "q5_technical": "Good",
+        "q6_mock_interviews": "Very Good",
+        "q7_doubts": "Good",
+        "q8_schedule": "Average",
+        "q9_overall": "Very Good"
+      },
+      "suggestions": "Evening doubt-clearing hours would help when lab assessments run late in the afternoon.",
+      "submittedAt": "2026-12-11T14:30:00.000Z",
+      "averageScore": 3.44
+    },
+    {
+      "id": "fb_103",
+      "studentName": "Karthik Rajan",
+      "yearOfStudy": "Third Year",
+      "department": "Electronics & Communication",
+      "email": "karthik.rajan@college.edu",
+      "answers": {
+        "q1_useful": "Good",
+        "q2_trainer": "Very Good",
+        "q3_aptitude": "Very Good",
+        "q4_communication": "Average",
+        "q5_technical": "Good",
+        "q6_mock_interviews": "Good",
+        "q7_doubts": "Good",
+        "q8_schedule": "Good",
+        "q9_overall": "Good"
+      },
+      "suggestions": "Include more embedded C and core electronics interview problems alongside quantitative aptitude.",
+      "submittedAt": "2026-12-12T11:20:00.000Z",
+      "averageScore": 3.11
+    },
+    {
+      "id": "fb_104",
+      "studentName": "Meera Krishnan",
+      "yearOfStudy": "Second Year",
+      "department": "Computer Science & Engineering",
+      "email": "meera.krishnan@college.edu",
+      "answers": {
+        "q1_useful": "Very Good",
+        "q2_trainer": "Very Good",
+        "q3_aptitude": "Good",
+        "q4_communication": "Very Good",
+        "q5_technical": "Good",
+        "q6_mock_interviews": "Good",
+        "q7_doubts": "Very Good",
+        "q8_schedule": "Very Good",
+        "q9_overall": "Very Good"
+      },
+      "suggestions": "Great head start for second-year students; group discussion practice really boosted speaking confidence.",
+      "submittedAt": "2026-12-13T09:45:00.000Z",
+      "averageScore": 3.67
+    },
+    {
+      "id": "fb_105",
+      "studentName": "Vikram Deshmukh",
+      "yearOfStudy": "Final Year",
+      "department": "Mechanical Engineering",
+      "email": "vikram.deshmukh@college.edu",
+      "answers": {
+        "q1_useful": "Good",
+        "q2_trainer": "Average",
+        "q3_aptitude": "Good",
+        "q4_communication": "Good",
+        "q5_technical": "Average",
+        "q6_mock_interviews": "Good",
+        "q7_doubts": "Average",
+        "q8_schedule": "Bad",
+        "q9_overall": "Average"
+      },
+      "suggestions": "Morning sessions clashed with workshop electives; dedicated technical tracks for core mechanical firms would help.",
+      "submittedAt": "2026-12-14T16:10:00.000Z",
+      "averageScore": 2.33
+    },
+    {
+      "id": "fb_106",
+      "studentName": "Divya Menon",
+      "yearOfStudy": "Third Year",
+      "department": "Electrical & Electronics",
+      "email": "divya.menon@college.edu",
+      "answers": {
+        "q1_useful": "Very Good",
+        "q2_trainer": "Good",
+        "q3_aptitude": "Very Good",
+        "q4_communication": "Good",
+        "q5_technical": "Good",
+        "q6_mock_interviews": "Very Good",
+        "q7_doubts": "Good",
+        "q8_schedule": "Good",
+        "q9_overall": "Good"
+      },
+      "suggestions": "Timed aptitude quizzes on probability and data interpretation were very helpful for internship tests.",
+      "submittedAt": "2026-12-15T12:05:00.000Z",
+      "averageScore": 3.33
+    },
+    {
+      "id": "fb_107",
+      "studentName": "Siddharth Joshi",
+      "yearOfStudy": "Third Year",
+      "department": "Civil Engineering",
+      "email": "siddharth.joshi@college.edu",
+      "answers": {
+        "q1_useful": "Good",
+        "q2_trainer": "Good",
+        "q3_aptitude": "Average",
+        "q4_communication": "Very Good",
+        "q5_technical": "Average",
+        "q6_mock_interviews": "Average",
+        "q7_doubts": "Good",
+        "q8_schedule": "Average",
+        "q9_overall": "Good"
+      },
+      "suggestions": "More one-on-one resume feedback sessions before pre-placement talks would make the programme stronger.",
+      "submittedAt": "2026-12-16T15:40:00.000Z",
+      "averageScore": 2.67
+    },
+    {
+      "id": "fb_108",
+      "studentName": "Nandini Rao",
+      "yearOfStudy": "Second Year",
+      "department": "Information Technology",
+      "email": "nandini.rao@college.edu",
+      "answers": {
+        "q1_useful": "Very Good",
+        "q2_trainer": "Very Good",
+        "q3_aptitude": "Very Good",
+        "q4_communication": "Very Good",
+        "q5_technical": "Very Good",
+        "q6_mock_interviews": "Good",
+        "q7_doubts": "Very Good",
+        "q8_schedule": "Good",
+        "q9_overall": "Very Good"
+      },
+      "suggestions": "The trainer explained SQL joins and data structures step by step with practical whiteboard examples.",
+      "submittedAt": "2026-12-17T11:10:00.000Z",
+      "averageScore": 3.78
+    }
+  ]
+}

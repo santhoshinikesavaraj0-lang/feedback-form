@@ -1,0 +1,6 @@
+{
+  "name": "Student Feedback Form for Placement Training",
+  "description": "College placement training feedback management system with student login, structured training evaluation form, duplicate submission protection, and an admin analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
